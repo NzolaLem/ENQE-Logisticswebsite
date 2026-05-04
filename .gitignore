@@ -1,0 +1,5 @@
+.DS_Store
+react-app/node_modules/
+react-app/dist/
+react-app/dist-tsc-node/
+react-app/*.tsbuildinfo
